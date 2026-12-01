@@ -78,7 +78,7 @@ body{margin:0;background:#f4f7fc;color:#0b2f6b;font-family:system-ui,-apple-syst
 </div>
 <script>
 // Facebook Page link: set it here; the button stays hidden while it is empty.
-var FACEBOOK_URL = '';
+var FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61596407707100';
 if (FACEBOOK_URL) { var fb = document.getElementById('fbBtn'); fb.href = FACEBOOK_URL; fb.hidden = false; }
 document.querySelectorAll('.btn').forEach(function (a) {
   a.addEventListener('click', function () { try { gtag('event', 'links_click', { link: a.dataset.k }); } catch (e) {} });
