@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>புதிய நில முகவர் பதிவு · Nilamlink</title>
+<link rel="icon" href="icon_32.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#123A63;--green:#3F9142;--gold:#C9972B;--bg:#F7F9FB;--line:#DBE6F5;--mut:#6B7A8D;--err:#B3261E}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);font-family:'Noto Sans Tamil','Poppins',system-ui,sans-serif;color:#1c2b3d;font-size:16px}
+.top{background:#fff;border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+.top img.ic{height:34px}.top img.wm{height:20px}
+.top h1{flex:1;margin:0;font-size:16px;font-weight:700;color:var(--navy);text-align:center;line-height:1.3}
+.lang{border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:18px;font:600 13px 'Poppins',sans-serif;padding:5px 14px;cursor:pointer}
+.wrap{max-width:480px;margin:0 auto;padding:18px 16px 40px}
+.photo{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:18px}
+.av{position:relative;width:128px;height:128px;border-radius:50%;border:3px solid var(--gold);background:#EEF3F6;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer}
+.av svg{width:60px;height:60px;fill:#6b7a8a}
+.av img{width:100%;height:100%;object-fit:cover;display:none}
+.cam{position:absolute;right:-2px;bottom:6px;width:38px;height:38px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;border:2px solid var(--bg)}
+.cam svg{width:18px;height:18px;fill:#fff}
+.avw{position:relative}
+.cap{font-weight:700;color:var(--navy);font-size:15px}
+.f{position:relative;margin-bottom:12px}
+.f input,.f select{width:100%;height:58px;border:1.5px solid var(--line);border-radius:14px;background:#fff;padding:0 14px 0 14px;font:500 16px 'Noto Sans Tamil','Poppins',sans-serif;color:#1c2b3d;outline:none;appearance:none;-webkit-appearance:none}
+.f input::placeholder{color:#5a6878;opacity:1}
+.f input:focus,.f select:focus{border-color:var(--navy);box-shadow:0 0 0 2px #12396324}
+.f select{padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23444' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;color:#5a6878}
+.f select.has{color:#1c2b3d}
+.f select:disabled{background-color:#fff;opacity:.7}
+.eye{position:absolute;right:6px;top:7px;width:44px;height:44px;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.eye svg{width:24px;height:24px;fill:#223}
+.hint{font-size:12px;color:var(--mut);margin:-6px 4px 12px}
+.terms{display:flex;gap:12px;align-items:flex-start;margin:18px 2px 8px;font:400 15px/1.55 'Poppins',sans-serif;color:#2a3a4d}
+.terms input{width:24px;height:24px;margin-top:2px;flex:none;accent-color:var(--navy)}
+.terms a{color:var(--navy);font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:56px;border:0;border-radius:16px;background:var(--navy);color:#fff;font:700 17px 'Noto Sans Tamil','Poppins',sans-serif;cursor:pointer;box-shadow:0 3px 8px #12396340}
+.btn:disabled{opacity:.6}
+.btn svg{width:22px;height:22px;fill:#fff}
+.err{display:none;background:#FCEBEA;color:var(--err);border-radius:12px;padding:12px 14px;margin:12px 0 0;font-size:14.5px;line-height:1.5}
+.ok{display:none;text-align:center;padding:30px 8px}
+.ok .tick{width:84px;height:84px;border-radius:50%;background:#E8F3E8;margin:0 auto 14px;display:flex;align-items:center;justify-content:center}
+.ok .tick svg{width:46px;height:46px;fill:var(--green)}
+.ok h2{margin:0 0 8px;color:var(--navy);font-size:22px}
+.ok p{margin:8px 0;line-height:1.7;color:#344256}
+.ok .id{display:inline-block;margin:8px 0;padding:6px 16px;background:#E8F0FA;border-radius:18px;font:600 15px 'Poppins',sans-serif;color:var(--navy)}
+.ok .wa{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:12px 22px;border-radius:14px;background:#fff;border:1.5px solid var(--green);color:var(--green);text-decoration:none;font-weight:700}
+.dis{font-size:12px;color:var(--mut);line-height:1.6;margin-top:18px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top">
+  <img class="ic" src="logo.png" alt=""><img class="wm" src="wm_light.png" alt="Nilamlink">
+  <h1 id="ttl">புதிய நில முகவர் பதிவு</h1>
+  <button type="button" class="lang" id="lang">EN</button>
+</div>
+<div class="wrap">
+ <form id="form" novalidate>
+  <div class="photo">
+    <div class="avw"><div class="av" id="av"><svg viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2.2c-3 0-9 1.5-9 4.5V21h18v-2.3c0-3-6-4.5-9-4.5z"/></svg><img id="avimg" alt=""></div>
+    <span class="cam"><svg viewBox="0 0 24 24"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 14.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg></span></div>
+    <div class="cap" id="capPhoto">உங்கள் புகைப்படம் (விருப்பம்)</div>
+    <input type="file" id="file" accept="image/*" hidden>
+  </div>
+  <div class="f"><input id="name" autocomplete="name" placeholder=""></div>
+  <div class="f"><input id="pass" type="password" autocomplete="new-password" placeholder=""><button type="button" class="eye" id="eye" aria-label="show"><svg viewBox="0 0 24 24"><path d="M12 5C7 5 2.7 8.1 1 12.5 2.7 16.9 7 20 12 20s9.3-3.1 11-7.5C21.3 8.1 17 5 12 5zm0 12.5a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></button></div>
+  <div class="f"><input id="mobile" type="tel" inputmode="numeric" autocomplete="tel" placeholder=""></div>
+  <div class="f"><input id="email" type="email" autocomplete="email" placeholder=""></div>
+  <div class="f"><input id="agency" placeholder=""></div>
+  <div class="f"><select id="district"><option value=""></option></select></div>
+  <div class="f"><select id="taluk" disabled><option value=""></option></select></div>
+  <div class="f"><input id="villages" placeholder=""></div>
+  <div class="f"><input id="exp" type="number" inputmode="decimal" min="0" max="80" placeholder=""></div>
+  <label class="terms"><input type="checkbox" id="terms"><span>I have read and accept the <a href="terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a> and <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. I am an independent agent, not a Nilamlink employee.</span></label>
+  <div class="err" id="err"></div>
+  <button class="btn" id="send" type="submit"><svg viewBox="0 0 24 24"><path d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg><span id="sendTxt">ஒப்புதலுக்கு அனுப்பு</span></button>
+  <p class="dis" id="dis">உங்கள் மொபைல் எண்ணும் கடவுச்சொல்லும் Nilamlink ஏஜென்ட் ஆப்பில் உள்நுழையப் பயன்படும். பதிவுக்குப் பிறகு ஒப்புதல் அளித்து, ஆப்பை உங்களுக்கு அனுப்புவோம்.</p>
+ </form>
+ <div class="ok" id="ok">
+   <div class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></div>
+   <h2 id="okH"></h2>
+   <div class="id" id="okId"></div>
+   <p id="okP1"></p>
+   <p id="okP2"></p>
+   <a class="wa" id="okWa" href="https://wa.me/917010880360" target="_blank" rel="noopener">WhatsApp · 70 10 880 360</a>
+ </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script>
+(function(){
+  var CFG=window.NILAM_CONFIG||{}, sb=null;
+  try{ sb=window.supabase.createClient(CFG.SUPABASE_URL,CFG.SUPABASE_ANON_KEY,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}}); }catch(e){}
+  var $=function(i){return document.getElementById(i)};
+  var lang='ta', photoBlob=null, taluks=[];
+  var T={
+    ta:{ttl:'புதிய நில முகவர் பதிவு',cap:'உங்கள் புகைப்படம் (விருப்பம்)',name:'பெயர் *',pass:'கடவுச்சொல் * (குறைந்தது 6 எழுத்து)',mobile:'மொபைல் * (இதுவே உள்நுழைவு)',email:'மின்னஞ்சல் * (கடவுச்சொல் மீட்புக்கு)',agency:'நிறுவனம் / Agency (இருந்தால்)',district:'மாவட்டம் *',taluk:'Taluk',villages:'பணிபுரியும் கிராமங்கள்',exp:'அனுபவம் (ஆண்டு)',send:'ஒப்புதலுக்கு அனுப்பு',sending:'அனுப்புகிறது…',
+      dis:'உங்கள் மொபைல் எண்ணும் கடவுச்சொல்லும் Nilamlink ஏஜென்ட் ஆப்பில் உள்நுழையப் பயன்படும். பதிவுக்குப் பிறகு ஒப்புதல் அளித்து, ஆப்பை உங்களுக்கு அனுப்புவோம்.',
+      eName:'உங்கள் பெயரை உள்ளிடவும்',ePass:'கடவுச்சொல் குறைந்தது 6 எழுத்து இருக்க வேண்டும்',eMob:'சரியான மொபைல் எண்ணை உள்ளிடவும்',eMail:'சரியான மின்னஞ்சலை உள்ளிடவும்',eDist:'மாவட்டத்தைத் தேர்வு செய்யவும்',eTerms:'Terms & Conditions-ஐ ஏற்க டிக் செய்யவும்',
+      eDup:'இந்த மொபைல் எண்ணில் ஏற்கனவே பதிவு உள்ளது. கடவுச்சொல் சரியாக இருந்தால் ஏஜென்ட் ஆப்பில் உள்நுழையவும்.',eConf:'உங்கள் மின்னஞ்சலுக்கு வந்த இணைப்பை உறுதிப்படுத்திய பின் இதே படிவத்தை மீண்டும் அனுப்பவும்.',eGen:'பதிவு தோல்வி. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.',
+      okH:'பதிவு பெறப்பட்டது',okP1:'உங்கள் விவரங்கள் ஒப்புதலுக்காக அனுப்பப்பட்டன. நாங்கள் பார்த்து உங்களைத் தொடர்பு கொள்வோம்.',okP2:'ஒப்புதல் கிடைத்ததும் Nilamlink ஏஜென்ட் ஆப்பை உங்களுக்கு அனுப்புவோம். அதில் இதே மொபைல் எண் மற்றும் கடவுச்சொல்லால் உள்நுழையலாம்.'},
+    en:{ttl:'New real estate agent registration',cap:'Your photo (optional)',name:'Name *',pass:'Password * (at least 6 characters)',mobile:'Mobile * (this is your login)',email:'Email * (for password recovery)',agency:'Company / Agency (if any)',district:'District *',taluk:'Taluk',villages:'Villages you work in',exp:'Experience (years)',send:'Send for approval',sending:'Sending…',
+      dis:'Your mobile number and password will be used to sign in to the Nilamlink Agent app. After you register we will approve you and send you the app.',
+      eName:'Enter your name',ePass:'Password must be at least 6 characters',eMob:'Enter a valid mobile number',eMail:'Enter a valid email',eDist:'Please select a district',eTerms:'Please tick to accept the Terms & Conditions',
+      eDup:'This mobile number is already registered. If your password is correct, sign in to the Agent app.',eConf:'Confirm the link sent to your email, then submit this form again.',eGen:'Registration failed. Check your internet connection and try again.',
+      okH:'Registration received',okP1:'Your details have been sent for approval. We will review them and contact you.',okP2:'Once approved, we will send you the Nilamlink Agent app. You can sign in with this same mobile number and password.'}
+  };
+  function setLang(l){
+    lang=l; var t=T[l]; document.documentElement.lang=l;
+    $('ttl').textContent=t.ttl; $('capPhoto').textContent=t.cap;
+    ['name','pass','mobile','email','agency','villages','exp'].forEach(function(k){$(k).placeholder=t[k]});
+    $('sendTxt').textContent=$('send').disabled?t.sending:t.send; $('dis').textContent=t.dis; $('lang').textContent=l==='ta'?'EN':'த';
+    var d=$('district'),dv=d.value; d.options[0].textContent=t.district; var k=$('taluk'); k.options[0].textContent=t.taluk;
+    $('okH').textContent=t.okH; $('okP1').textContent=t.okP1; $('okP2').textContent=t.okP2;
+  }
+  function err(m){var e=$('err');e.textContent=m;e.style.display=m?'block':'none';if(m)e.scrollIntoView({block:'center',behavior:'smooth'})}
+  $('lang').onclick=function(){setLang(lang==='ta'?'en':'ta')};
+  $('eye').onclick=function(){var p=$('pass');p.type=p.type==='password'?'text':'password'};
+  $('av').onclick=function(){$('file').click()};
+  $('file').onchange=function(){
+    var f=this.files[0]; if(!f) return;
+    var im=new Image(), u=URL.createObjectURL(f);
+    im.onload=function(){
+      var m=900, s=Math.min(1,m/Math.max(im.width,im.height)), c=document.createElement('canvas');
+      c.width=Math.round(im.width*s); c.height=Math.round(im.height*s); c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+      c.toBlob(function(b){photoBlob=b; $('avimg').src=URL.createObjectURL(b); $('avimg').style.display='block'; document.querySelector('#av svg').style.display='none'},'image/jpeg',0.85);
+      URL.revokeObjectURL(u);
+    };
+    im.src=u;
+  };
+  function fillDistricts(list){
+    var d=$('district'); d.innerHTML='<option value="">'+T[lang].district+'</option>';
+    list.forEach(function(n){var o=document.createElement('option');o.value=n;o.textContent=n;d.appendChild(o)});
+  }
+  $('district').onchange=function(){
+    this.className=this.value?'has':'';
+    var k=$('taluk'); k.innerHTML='<option value="">'+T[lang].taluk+'</option>'; k.className='';
+    var list=taluks.filter(function(t){return t.district_name===$('district').value}).map(function(t){return t.taluk_name}).sort();
+    list.forEach(function(n){var o=document.createElement('option');o.value=n;o.textContent=n;k.appendChild(o)});
+    k.disabled=!$('district').value||!list.length;
+  };
+  $('taluk').onchange=function(){this.className=this.value?'has':''};
+  setLang('ta');
+  if(!sb){ $('send').addEventListener('click',function(){err(T[lang].eGen)}); return; }
+  Promise.all([sb.from('districts').select('district_name').order('district_name'),sb.from('taluks').select('taluk_name,district_name').order('taluk_name').range(0,999)]).then(function(r){
+    fillDistricts((r[0].data||[]).map(function(x){return x.district_name})); taluks=r[1].data||[]; setLang(lang);
+  }).catch(function(){fillDistricts([])});
+  function mapEmail(m){var d=m.replace(/[^0-9]/g,''); if(d.length>10) d=d.slice(-10); return d+'@agent.nilam360.in'}
+  $('form').onsubmit=function(ev){
+    ev.preventDefault(); err(''); var t=T[lang];
+    var name=$('name').value.trim(), pass=$('pass').value, mob=$('mobile').value.trim(), em=$('email').value.trim();
+    if(name.length<2) return err(t.eName);
+    if(pass.length<6) return err(t.ePass);
+    if(!/^[0-9+ -]{10,15}$/.test(mob)) return err(t.eMob);
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return err(t.eMail);
+    if(!$('district').value) return err(t.eDist);
+    if(!$('terms').checked) return err(t.eTerms);
+    var btn=$('send'); btn.disabled=true; $('sendTxt').textContent=t.sending;
+    var fail=function(m){btn.disabled=false; $('sendTxt').textContent=t.send; err(m)};
+    var login=mapEmail(mob);
+    sb.auth.signUp({email:login,password:pass}).then(function(r){
+      if(r.error){
+        if(/already|registered/i.test(r.error.message||'')) return sb.auth.signInWithPassword({email:login,password:pass});
+        throw r.error;
+      }
+      if(!r.data.session) throw {code:'confirm'};
+      return r;
+    }).then(function(r){
+      if(r.error||!r.data.session) throw {code:'dup'};
+      return sb.rpc('register_broker',{p_full_name:name,p_mobile:mob,p_agency:$('agency').value.trim()||null,p_email:em,p_district:$('district').value,p_taluk:$('taluk').value||null,p_villages:$('villages').value.trim()||null,p_experience:$('exp').value===''?null:Number($('exp').value),p_terms:true,p_terms_version:'2026-11'});
+    }).then(function(r){
+      if(r.error){ if(/already registered/i.test(r.error.message||'')) throw {code:'dup'}; throw r.error; }
+      var id=r.data;
+      var done=function(){ $('form').style.display='none'; $('ok').style.display='block'; $('okId').textContent=id||''; window.scrollTo(0,0); sb.auth.signOut(); };
+      if(!photoBlob) return done();
+      sb.auth.getUser().then(function(u){
+        var uid=u.data.user.id, path='partner-profiles/'+uid+'/'+Date.now()+'.jpg';
+        return sb.storage.from('property-photos').upload(path,photoBlob,{contentType:'image/jpeg'}).then(function(x){
+          if(x.error) throw x.error; var url=sb.storage.from('property-photos').getPublicUrl(path).data.publicUrl;
+          return sb.rpc('broker_set_photo',{p_url:url});
+        });
+      }).then(done,done);
+    }).catch(function(e){
+      if(e&&e.code==='confirm') return fail(t.eConf);
+      if(e&&e.code==='dup') return fail(t.eDup);
+      fail(t.eGen);
+    });
+  };
+})();
+</script>
+</body>
+</html>
