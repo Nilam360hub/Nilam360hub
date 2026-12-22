@@ -4715,6 +4715,10 @@ function phArt(k) {
   },true);
   var h=location.hash;if(h==='#trust')trust();
 })();
+  // Direct link for agents: nilamlink.in/#join-agent opens the agent join form
+  window.addEventListener('load',function(){
+    if(location.hash==='#join-agent'&&typeof openRoleModal==='function'){setTimeout(function(){openRoleModal('Broker');},400);}
+  });
 </script>
 <script>
 (function(){

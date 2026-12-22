@@ -2582,7 +2582,7 @@ section[id],[id=top],[id=about],[id=contact]{scroll-margin-top:96px}
         var satLabels = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {
           maxZoom: 18, pane: 'overlayPane'
         });
-        osmLayer.addTo(leafletMap);
+        satLayer.addTo(leafletMap); satLabels.addTo(leafletMap);
         leafletMap.setView(DEFAULT_MAP_CENTER, 10);
 
         // Map / Satellite switch + Fullscreen button (English labels in both languages)
@@ -2590,8 +2590,10 @@ section[id],[id=top],[id=about],[id=contact]{scroll-margin-top:96px}
           options: { position: 'topright' },
           onAdd: function () {
             var box = L.DomUtil.create('div', 'map-ctl');
-            var bMap = L.DomUtil.create('button', 'on', box); bMap.type = 'button'; bMap.textContent = 'Map';
-            var bSat = L.DomUtil.create('button', '', box); bSat.type = 'button'; bSat.textContent = 'Satellite';
+            var bMap = L.DomUtil.create('button', '', box); bMap.type = 'button'; bMap.textContent = 'Map';
+            var bSat = L.DomUtil.create('button', 'on', box); bSat.type = 'button'; bSat.textContent = 'Satellite';
+            var bG = L.DomUtil.create('button', '', box); bG.type = 'button'; bG.textContent = 'Google';
+            bG.onclick = function () { var c = pickedLatLng || leafletMap.getCenter(); window.open('https://www.google.com/maps/@?api=1&map_action=map&center=' + c.lat + ',' + c.lng + '&zoom=17&basemap=satellite', '_blank', 'noopener'); };
             var bFull = L.DomUtil.create('button', '', box); bFull.type = 'button'; bFull.textContent = 'Full'; bFull.setAttribute('aria-label', 'Full screen');
             L.DomEvent.disableClickPropagation(box);
             bMap.onclick = function () { leafletMap.removeLayer(satLayer); leafletMap.removeLayer(satLabels); osmLayer.addTo(leafletMap); bMap.className = 'on'; bSat.className = ''; };
